@@ -1,16 +1,16 @@
 {
-  "uppdaterad": "2026-11-29T11:10:03+00:00",
+  "uppdaterad": "2026-11-29T11:15:05+00:00",
   "värden": {
     "Utetemperatur": {
       "värde": 1.5,
       "enhet": "°C"
     },
     "Framledning": {
-      "värde": 20.8,
+      "värde": 22.3,
       "enhet": "°C"
     },
     "Retur": {
-      "värde": 20.1,
+      "värde": 19.6,
       "enhet": "°C"
     },
     "Varmvatten topp": {
@@ -18,7 +18,7 @@
       "enhet": "°C"
     },
     "Medeltemperatur ute": {
-      "värde": -1.4,
+      "värde": -1.3,
       "enhet": "°C"
     },
     "Tillsatsvärme effekt (kW)": {
