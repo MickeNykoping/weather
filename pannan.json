@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-01T03:10:02+00:00",
+  "uppdaterad": "2026-12-01T03:15:02+00:00",
   "värden": {
     "Utetemperatur": {
       "värde": 1.5,
@@ -26,7 +26,7 @@
       "enhet": "kW"
     },
     "Pump värmebärare (%)": {
-      "värde": 55.0,
+      "värde": 53.0,
       "enhet": "%"
     },
     "Värmekurva": {
