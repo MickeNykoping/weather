@@ -1,12 +1,12 @@
 {
-  "uppdaterad": "2026-12-02T02:30:02+00:00",
+  "uppdaterad": "2026-12-02T02:35:02+00:00",
   "värden": {
     "Utetemperatur": {
       "värde": 4.5,
       "enhet": "°C"
     },
     "Framledning": {
-      "värde": 48.2,
+      "värde": 48.7,
       "enhet": "°C"
     },
     "Retur": {
