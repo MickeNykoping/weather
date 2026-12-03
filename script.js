@@ -377,6 +377,7 @@ setInterval(loadWeather, 30000);
    ENERGI
 ============================================================ */
 async function loadEnergi() {
+    const tidEl = document.getElementById("energi_tid");
     try {
         const r = await fetch(`energi.json?t=${Date.now()}`, { cache: "no-store" });
         const e = await r.json();
@@ -396,10 +397,20 @@ async function loadEnergi() {
                     <span class="value-unit">${enhet}</span>
                 </div>
             </div>`).join("");
-        document.getElementById("energi_tid").textContent =
-            "Uppdaterad " + new Date(e.uppdaterad).toLocaleString("sv-SE");
+
+        const uppdaterad = new Date(e.uppdaterad);
+        const minuter = (Date.now() - uppdaterad.getTime()) / 60000;
+        if (minuter > 10) {
+            tidEl.textContent = "⚠ Gammal data, senast uppdaterad " + uppdaterad.toLocaleString("sv-SE");
+            tidEl.style.color = "#f59e0b";
+        } else {
+            tidEl.textContent = "Uppdaterad " + uppdaterad.toLocaleString("sv-SE");
+            tidEl.style.color = "";
+        }
     } catch (err) {
         document.getElementById("energi_värden").textContent = "Kunde inte läsa energi.json";
+        tidEl.textContent = "⚠ Ingen ny data från elmätaren";
+        tidEl.style.color = "#f59e0b";
     }
 }
 loadEnergi();
