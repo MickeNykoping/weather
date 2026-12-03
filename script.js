@@ -405,4 +405,3 @@ async function loadEnergi() {
 }
 loadEnergi();
 setInterval(loadEnergi, 60000);
-SLUT
