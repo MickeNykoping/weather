@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-07T20:45:03+00:00",
+  "uppdaterad": "2026-12-07T20:50:02+00:00",
   "värden": {
     "Utetemperatur": {
       "värde": 1.0,
@@ -10,7 +10,7 @@
       "enhet": "°C"
     },
     "Retur": {
-      "värde": 24.1,
+      "värde": 25.1,
       "enhet": "°C"
     },
     "Varmvatten topp": {
