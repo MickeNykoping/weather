@@ -58,12 +58,32 @@ async function loadPriser() {
         svg += `</svg>`;
         graf.innerHTML = svg;
 
-        const min = rader.reduce((a, b) => (b.v < a.v ? b : a));
-        const max = rader.reduce((a, b) => (b.v > a.v ? b : a));
         const aktuell = aktuellIdx >= 0 ? rader[aktuellIdx] : null;
-        info.textContent =
-            (aktuell ? `Just nu: ${aktuell.v.toFixed(1)} öre/kWh` : "Just nu: –") +
-            ` · Billigast kl ${hh(min.t)} (${min.v.toFixed(1)}) · Dyrast kl ${hh(max.t)} (${max.v.toFixed(1)})`;
+        const idagStr = new Date().toDateString();
+        const imorgonStr = new Date(Date.now() + 86400000).toDateString();
+        const idag = rader.filter(x => x.t.toDateString() === idagStr);
+        const imorgon = rader.filter(x => x.t.toDateString() === imorgonStr);
+        const lagst = idag.length ? idag.reduce((a, b) => (b.v < a.v ? b : a)) : null;
+        const hogst = idag.length ? idag.reduce((a, b) => (b.v > a.v ? b : a)) : null;
+        const snitt = a => a.length ? (a.reduce((s, x) => s + x.v, 0) / a.length).toFixed(1) : "–";
+
+        const kort = (etikett, varde, enhet, under, farg) => `
+            <div style="flex:1;min-width:160px;background:#0f172a;border:1px solid #1e293b;border-radius:8px;padding:10px 14px;">
+                <div style="font-size:12px;color:#94a3b8;letter-spacing:.05em;text-transform:uppercase;">${etikett}</div>
+                <div style="font-size:24px;font-weight:700;color:${farg};">${varde} <span style="font-size:13px;color:#94a3b8;font-weight:400;">${enhet}</span></div>
+                <div style="font-size:12px;color:#94a3b8;">${under}</div>
+            </div>`;
+
+        info.innerHTML = `<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;">` +
+            kort("SE3 just nu", aktuell ? aktuell.v.toFixed(1) : "–", "öre/kWh",
+                 aktuell ? `Kl ${hh(aktuell.t)}` : "Ingen aktuell kvart", "#a78bfa") +
+            kort("Lägst idag", lagst ? lagst.v.toFixed(1) : "–", "öre/kWh",
+                 lagst ? `Kl ${hh(lagst.t)}` : "", "#22c55e") +
+            kort("Högst idag", hogst ? hogst.v.toFixed(1) : "–", "öre/kWh",
+                 hogst ? `Kl ${hh(hogst.t)}` : "", "#ef4444") +
+            kort("Imorgon", snitt(imorgon), "öre/kWh snitt",
+                 imorgon.length ? "Medelvärde för dygnet" : "Ej publicerat ännu", "#e2e8f0") +
+            `</div>`;
     } catch (err) {
         graf.textContent = "Kunde inte läsa priser.json";
         info.textContent = "";
