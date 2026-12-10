@@ -1,8 +1,8 @@
 {
-  "uppdaterad": "2026-12-10T19:25:39+00:00",
-  "effekt_w": 1741,
-  "senaste_timmen_kwh": 1.65,
+  "uppdaterad": "2026-12-10T19:25:45+00:00",
+  "effekt_w": 1739,
+  "senaste_timmen_kwh": 1.647,
   "idag_kwh": 66.608,
   "idag_kostnad_kr": 135.56,
-  "totalt_kwh": 41065.075
+  "totalt_kwh": 41065.077
 }
