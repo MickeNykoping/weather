@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-11T17:40:04+00:00",
+  "uppdaterad": "2026-12-11T17:45:02+00:00",
   "värden": {
     "Utetemperatur": {
       "värde": -0.5,
@@ -18,7 +18,7 @@
       "enhet": "°C"
     },
     "Medeltemperatur ute": {
-      "värde": -1.0,
+      "värde": -0.9,
       "enhet": "°C"
     },
     "Tillsatsvärme effekt (kW)": {
