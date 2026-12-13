@@ -1,16 +1,16 @@
 {
-  "uppdaterad": "2026-12-13T09:35:01+00:00",
+  "uppdaterad": "2026-12-13T09:40:02+00:00",
   "värden": {
     "Utetemperatur": {
       "värde": -3.0,
       "enhet": "°C"
     },
     "Framledning": {
-      "värde": 41.9,
+      "värde": 41.4,
       "enhet": "°C"
     },
     "Retur": {
-      "värde": 39.6,
+      "värde": 38.6,
       "enhet": "°C"
     },
     "Varmvatten topp": {
