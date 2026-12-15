@@ -1,12 +1,12 @@
 {
-  "uppdaterad": "2026-12-15T15:30:03+00:00",
+  "uppdaterad": "2026-12-15T15:45:02+00:00",
   "värden": {
     "Utetemperatur": {
       "värde": 1.0,
       "enhet": "°C"
     },
     "Framledning": {
-      "värde": 46.4,
+      "värde": 44.9,
       "enhet": "°C"
     },
     "Retur": {
@@ -22,11 +22,11 @@
       "enhet": "°C"
     },
     "Tillsatsvärme effekt (kW)": {
-      "värde": 6.7,
+      "värde": 0.0,
       "enhet": "kW"
     },
     "Pump värmebärare (%)": {
-      "värde": 40.0,
+      "värde": 26.0,
       "enhet": "%"
     },
     "Värmekurva": {
