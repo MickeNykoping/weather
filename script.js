@@ -400,7 +400,7 @@ async function loadEnergi() {
 
         const uppdaterad = new Date(e.uppdaterad);
         const minuter = (Date.now() - uppdaterad.getTime()) / 60000;
-        if (minuter > 10) {
+        if (minuter > 25) {
             tidEl.textContent = "⚠ Gammal data, senast uppdaterad " + uppdaterad.toLocaleString("sv-SE");
             tidEl.style.color = "#f59e0b";
         } else {
