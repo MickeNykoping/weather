@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-19T18:45:01+00:00",
+  "uppdaterad": "2026-12-19T19:00:02+00:00",
   "värden": {
     "Utetemperatur": {
       "värde": 4.5,
@@ -22,11 +22,11 @@
       "enhet": "°C"
     },
     "Tillsatsvärme effekt (kW)": {
-      "värde": 4.0,
+      "värde": 2.7,
       "enhet": "kW"
     },
     "Pump värmebärare (%)": {
-      "värde": 26.0,
+      "värde": 24.0,
       "enhet": "%"
     },
     "Värmekurva": {
