@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-31T08:45:02+00:00",
+  "uppdaterad": "2026-12-31T09:00:02+00:00",
   "värden": {
     "Utetemperatur": {
       "värde": 3.0,
@@ -10,11 +10,11 @@
       "enhet": "°C"
     },
     "Retur": {
-      "värde": 43.1,
+      "värde": 42.6,
       "enhet": "°C"
     },
     "Varmvatten topp": {
-      "värde": 50.4,
+      "värde": 49.9,
       "enhet": "°C"
     },
     "Medeltemperatur ute": {
@@ -22,7 +22,7 @@
       "enhet": "°C"
     },
     "Tillsatsvärme effekt (kW)": {
-      "värde": 4.0,
+      "värde": 2.7,
       "enhet": "kW"
     },
     "Pump värmebärare (%)": {
